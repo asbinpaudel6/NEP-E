@@ -1,0 +1,3 @@
+report_date,symbol,company,sector,eps,roe,npl,nim,car,pb,pe,revenue_growth,debt_equity,operating_margin,premium_growth,claims_ratio,solvency,occupancy,generation_growth,recovery_rate,cost_of_funds,nav,nav_return,discount_premium,expense_ratio,inventory_turnover
+2026-01-15,EXAMPLE1,Example Bank,Banking,25,12,3.2,3.1,13,1.1,14,,,,,,,,,,,,
+2026-01-15,EXAMPLE2,Example Hydro,Hydropower,18,9,,,,,22,12,2.4,,,,,,5,,,,,,,

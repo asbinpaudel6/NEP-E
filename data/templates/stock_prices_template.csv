@@ -1,0 +1,3 @@
+date,symbol,company,sector,open,high,low,close,turnover,shares_traded
+2026-01-02,EXAMPLE1,Example Bank,Banking,345,355,342,350,25000000,70000
+2026-01-02,EXAMPLE2,Example Hydro,Hydropower,415,425,410,420,35000000,83000
